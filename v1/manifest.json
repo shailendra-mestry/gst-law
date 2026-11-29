@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-11-29",
   "datasets": {
     "meta": {
       "version": "2026-11-21.1",
@@ -9,16 +9,16 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-11-21.1.json"
     },
     "enrichment": {
-      "version": "2026-11-23.1",
-      "sha256": "27a4b7b897e242a4e02a5fe053239d2d43db911cc7456b868dea3be3ee09cd1a",
-      "bytes": 1041643,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-11-23.1.json"
+      "version": "2026-11-29.1",
+      "sha256": "bae85e78d1eddd1045b71fa60d9822816e3f8680559fe5733eef9d7eb252dc3c",
+      "bytes": 1046432,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-11-29.1.json"
     },
     "caselaw": {
-      "version": "2026-11-23.1",
-      "sha256": "1bf0a17e1667a3361755e92f3a2796f09438c3c7e6836b630aff032fd3e7b0f3",
-      "bytes": 688453,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-11-23.1.json"
+      "version": "2026-11-29.1",
+      "sha256": "8e695b956b561eeb63799dfa9826689477cad66c5e7c7b95665d900206974270",
+      "bytes": 693406,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-11-29.1.json"
     },
     "gst-notifications": {
       "version": "2026-11-24.1",
@@ -111,10 +111,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-11-21.1.json"
     },
     "semantic-index": {
-      "version": "2026-09-26.3",
-      "sha256": "04745bc3b0916ee17c37787cb3eee21579eb2f5e48a437965e721e8554a59c9d",
-      "bytes": 1239536,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/semantic-index.2026-09-26.3.json"
+      "version": "2026-11-29.1",
+      "sha256": "68ce82eafe6b252b0e4976f2413257b72791ced409afdaa49f270d1fc278e718",
+      "bytes": 1303394,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/semantic-index.2026-11-29.1.json"
     },
     "dense-index": {
       "version": "2026-09-03.1",
@@ -136,6 +136,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-11-29.1",
+      "date": "2026-11-29",
+      "note": "Case law: Bhandari Scrap Traders, K.K. Alloys, Rainbow Papers"
+    },
     {
       "version": "2026-11-27.1",
       "date": "2026-11-27",
@@ -230,11 +235,6 @@
       "version": "2026-10-28.2",
       "date": "2026-10-28",
       "note": "search-index tier stamps restored (regression since the #28 round)"
-    },
-    {
-      "version": "2026-10-28.1",
-      "date": "2026-10-28",
-      "note": "Section 15/34/54 provision text: Finance Act 2026 commencement (Notification 03/2026-CT)"
     }
   ]
 }
