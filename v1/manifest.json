@@ -9,16 +9,16 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-11-21.1.json"
     },
     "enrichment": {
-      "version": "2026-11-29.1",
-      "sha256": "bae85e78d1eddd1045b71fa60d9822816e3f8680559fe5733eef9d7eb252dc3c",
-      "bytes": 1046432,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-11-29.1.json"
+      "version": "2026-11-29.2",
+      "sha256": "a3212889e9f7e0e3d92e9d578fcd69de08e30d1747d11096a5b9567e81f3e4b0",
+      "bytes": 1055754,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-11-29.2.json"
     },
     "caselaw": {
-      "version": "2026-11-29.1",
-      "sha256": "8e695b956b561eeb63799dfa9826689477cad66c5e7c7b95665d900206974270",
-      "bytes": 693406,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-11-29.1.json"
+      "version": "2026-11-29.2",
+      "sha256": "fa694033a2800412518bebcbe6ed07517cab6a6190505c7f8d1612a6eb714225",
+      "bytes": 702647,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-11-29.2.json"
     },
     "gst-notifications": {
       "version": "2026-11-24.1",
@@ -111,10 +111,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-11-21.1.json"
     },
     "semantic-index": {
-      "version": "2026-11-29.1",
-      "sha256": "68ce82eafe6b252b0e4976f2413257b72791ced409afdaa49f270d1fc278e718",
-      "bytes": 1303394,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/semantic-index.2026-11-29.1.json"
+      "version": "2026-11-29.2",
+      "sha256": "15e9627b25ff7de441436df7c457c370fe08f338c9fb06eac3c320c4d544b7ad",
+      "bytes": 1307398,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/semantic-index.2026-11-29.2.json"
     },
     "dense-index": {
       "version": "2026-09-03.1",
@@ -136,6 +136,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-11-29.2",
+      "date": "2026-11-29",
+      "note": "Case law: D.P. Jain (corporate guarantees), Metal One, Alstom and JFE Steel (secondment)"
+    },
     {
       "version": "2026-11-29.1",
       "date": "2026-11-29",
@@ -230,11 +235,6 @@
       "version": "2026-11-01.1",
       "date": "2026-11-01",
       "note": "Instruction 02/2026-GST (arrest halt, SCN floor, e-way-bill safeguards); notif-05 rules content (r54/60/62/63/86 Explained + 11 pending-wording notices); hyphen-join PDF-parsing fix"
-    },
-    {
-      "version": "2026-10-28.2",
-      "date": "2026-10-28",
-      "note": "search-index tier stamps restored (regression since the #28 round)"
     }
   ]
 }

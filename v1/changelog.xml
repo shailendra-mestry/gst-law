@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Sun, 29 Nov 2026 07:26:12 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 07:56:45 GMT</lastBuildDate>
+    <item>
+      <title>Case law: D.P. Jain (corporate guarantees), Metal One, Alstom and JFE Steel (secondment)</title>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-11-29.2</guid>
+      <description>2026-11-29 · package 2026-11-29.2</description>
+    </item>
     <item>
       <title>Case law: Bhandari Scrap Traders, K.K. Alloys, Rainbow Papers</title>
       <pubDate>Sun, 29 Nov 2026 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Sun, 01 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-01.1</guid>
       <description>2026-11-01 · package 2026-11-01.1</description>
-    </item>
-    <item>
-      <title>search-index tier stamps restored (regression since the #28 round)</title>
-      <pubDate>Wed, 28 Oct 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-10-28.2</guid>
-      <description>2026-10-28 · package 2026-10-28.2</description>
     </item>
 </channel></rss>
