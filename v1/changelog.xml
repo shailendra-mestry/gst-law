@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Sun, 29 Nov 2026 11:48:35 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:39:13 GMT</lastBuildDate>
+    <item>
+      <title>Statutory text: OCR and parse fixes (search, quiz quotes, checklists)</title>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-11-29.3</guid>
+      <description>2026-11-29 · package 2026-11-29.3</description>
+    </item>
     <item>
       <title>Updated: quiz</title>
       <pubDate>Sun, 29 Nov 2026 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Mon, 02 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-02.2</guid>
       <description>2026-11-02 · package 2026-11-02.2</description>
-    </item>
-    <item>
-      <title>Rules 19/20/21 (notif-05); 27 rate notifications + circulars 265/266 (57th Council); 11 advisories + Notification 07/2026-CT</title>
-      <pubDate>Mon, 02 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-02.1</guid>
-      <description>2026-11-02 · package 2026-11-02.1</description>
     </item>
 </channel></rss>
