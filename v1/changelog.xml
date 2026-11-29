@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Sun, 29 Nov 2026 07:56:45 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 11:48:35 GMT</lastBuildDate>
+    <item>
+      <title>Updated: quiz</title>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-11-29.2</guid>
+      <description>2026-11-29 · package 2026-11-29.2</description>
+    </item>
     <item>
       <title>Case law: D.P. Jain (corporate guarantees), Metal One, Alstom and JFE Steel (secondment)</title>
       <pubDate>Sun, 29 Nov 2026 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Mon, 02 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-02.1</guid>
       <description>2026-11-02 · package 2026-11-02.1</description>
-    </item>
-    <item>
-      <title>Instruction 02/2026-GST (arrest halt, SCN floor, e-way-bill safeguards); notif-05 rules content (r54/60/62/63/86 Explained + 11 pending-wording notices); hyphen-join PDF-parsing fix</title>
-      <pubDate>Sun, 01 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-01.1</guid>
-      <description>2026-11-01 · package 2026-11-01.1</description>
     </item>
 </channel></rss>

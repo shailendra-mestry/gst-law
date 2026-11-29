@@ -133,9 +133,20 @@
       "sha256": "1a0458a7365a398fb1dc1e2bbe3c12a57627e3d93986d34425454f18ae00c121",
       "bytes": 13762,
       "url": "https://shailendra-mestry.github.io/gst-law/v1/forms-index.2026-11-03.1.json"
+    },
+    "quiz": {
+      "version": "2026-11-29.1",
+      "sha256": "9d1103247d23a7a6878c1afac046aee4c4c618ac05dcc2641d43ee549c86fc80",
+      "bytes": 625695,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/quiz.2026-11-29.1.json"
     }
   },
   "changelog": [
+    {
+      "version": "2026-11-29.2",
+      "date": "2026-11-29",
+      "note": "Updated: quiz"
+    },
     {
       "version": "2026-11-29.2",
       "date": "2026-11-29",
@@ -230,11 +241,6 @@
       "version": "2026-11-02.1",
       "date": "2026-11-02",
       "note": "Rules 19/20/21 (notif-05); 27 rate notifications + circulars 265/266 (57th Council); 11 advisories + Notification 07/2026-CT"
-    },
-    {
-      "version": "2026-11-01.1",
-      "date": "2026-11-01",
-      "note": "Instruction 02/2026-GST (arrest halt, SCN floor, e-way-bill safeguards); notif-05 rules content (r54/60/62/63/86 Explained + 11 pending-wording notices); hyphen-join PDF-parsing fix"
     }
   ]
 }
