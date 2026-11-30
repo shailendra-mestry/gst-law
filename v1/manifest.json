@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "datasets": {
     "meta": {
       "version": "2026-11-29.1",
@@ -9,16 +9,16 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-11-29.1.json"
     },
     "enrichment": {
-      "version": "2026-11-29.3",
-      "sha256": "100f301c75267e1421e1f2f294cc657f2f0c4f79198b90f1d958b0ebae3699a5",
-      "bytes": 1056293,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-11-29.3.json"
+      "version": "2026-11-30.1",
+      "sha256": "4c5fd889ea5dc0946d84fa5a9861a22772d580a2fb5fe5a9c52f268cc26c9b91",
+      "bytes": 1094516,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-11-30.1.json"
     },
     "caselaw": {
-      "version": "2026-11-29.2",
-      "sha256": "fa694033a2800412518bebcbe6ed07517cab6a6190505c7f8d1612a6eb714225",
-      "bytes": 702647,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-11-29.2.json"
+      "version": "2026-11-30.1",
+      "sha256": "27c9f8a16ff99fcc55ce91af1201c5999ec2f09f596141672e2d8166f7bca241",
+      "bytes": 721710,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-11-30.1.json"
     },
     "gst-notifications": {
       "version": "2026-11-24.1",
@@ -143,6 +143,11 @@
   },
   "changelog": [
     {
+      "version": "2026-11-30.1",
+      "date": "2026-11-30",
+      "note": "Education & training sector hub: 8 new case notes"
+    },
+    {
       "version": "2026-11-29.3",
       "date": "2026-11-29",
       "note": "Statutory text: OCR and parse fixes (search, quiz quotes, checklists)"
@@ -236,11 +241,6 @@
       "version": "2026-11-02.3",
       "date": "2026-11-02",
       "note": "Notification 06/2026-Central Tax added; gists for 06/07-2026-CT"
-    },
-    {
-      "version": "2026-11-02.2",
-      "date": "2026-11-02",
-      "note": "Notification 07/2026-Central Tax: backfilled missing full text"
     }
   ]
 }
