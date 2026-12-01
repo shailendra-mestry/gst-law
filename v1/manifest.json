@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-01",
   "datasets": {
     "meta": {
-      "version": "2026-11-29.1",
-      "sha256": "8bed784cfdf9789017001615fe6c60ac79530f8ed8b222be7949113111f47d72",
+      "version": "2026-12-01.1",
+      "sha256": "9023e8bbb65f0074b0f8e67ea70e727c71f9b55d475fbc6977a0fab5723a4710",
       "bytes": 1785,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-11-29.1.json"
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-01.1.json"
     },
     "enrichment": {
-      "version": "2026-11-30.1",
-      "sha256": "4c5fd889ea5dc0946d84fa5a9861a22772d580a2fb5fe5a9c52f268cc26c9b91",
-      "bytes": 1094516,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-11-30.1.json"
+      "version": "2026-12-01.1",
+      "sha256": "7d4756cd9ca5317a2fd4a477c2ff3ac367e385e281dc1a7aceb1da7169e6fe07",
+      "bytes": 1096018,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-01.1.json"
     },
     "caselaw": {
       "version": "2026-11-30.1",
@@ -21,10 +21,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-11-30.1.json"
     },
     "gst-notifications": {
-      "version": "2026-11-24.1",
-      "sha256": "a760174dfcf2870ef43057c66f7c32c143ef18a458f854056bc3a1dc29410395",
-      "bytes": 9238024,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-notifications.2026-11-24.1.json"
+      "version": "2026-12-01.1",
+      "sha256": "755fce75751e0981716d9c3ca9172d50f1e85800fc6c58a9a674e033673ecaf0",
+      "bytes": 9244217,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-notifications.2026-12-01.1.json"
     },
     "gst-circulars": {
       "version": "2026-11-23.1",
@@ -105,10 +105,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-recode-2022.2026-10-21.1.json"
     },
     "search-index": {
-      "version": "2026-11-29.1",
-      "sha256": "cd824efc92b31ddead9dcb588c7375e9b3dc25cd0596c5296edff3a9a13f4cf1",
-      "bytes": 980482,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-11-29.1.json"
+      "version": "2026-12-01.1",
+      "sha256": "96151fe7300dde2e6918d1d22e6f62df894fe875c50dd06aeaa72428abc1cd86",
+      "bytes": 980696,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-12-01.1.json"
     },
     "semantic-index": {
       "version": "2026-11-29.2",
@@ -129,10 +129,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/instrument-index.2026-09-03.1.json"
     },
     "forms-index": {
-      "version": "2026-11-29.1",
-      "sha256": "7624e7b6d78b8ed87b64622d73cb1c44c1a8d98a6b6537b0fa1967272a6ed261",
-      "bytes": 13774,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/forms-index.2026-11-29.1.json"
+      "version": "2026-12-01.1",
+      "sha256": "a6955292cc55b7e074733fc877e950ef508838eaabd3a3f810ece3a6d105f202",
+      "bytes": 13752,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/forms-index.2026-12-01.1.json"
     },
     "quiz": {
       "version": "2026-11-29.2",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-01.1",
+      "date": "2026-12-01",
+      "note": "Notification 08/2026-Central Tax (rule 20 auto-cancellation) and the 25 Nov 2026 corrigendum (rule 21)"
+    },
     {
       "version": "2026-12-01.1",
       "date": "2026-12-01",
@@ -236,11 +241,6 @@
       "version": "2026-11-03.1",
       "date": "2026-11-03",
       "note": "Fix: advisory 28 duplicate list sentence"
-    },
-    {
-      "version": "2026-11-02.4",
-      "date": "2026-11-02",
-      "note": "Fix: 06/07-2026-CT sort order"
     }
   ]
 }

@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Tue, 01 Dec 2026 08:50:30 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 10:19:16 GMT</lastBuildDate>
+    <item>
+      <title>Notification 08/2026-Central Tax (rule 20 auto-cancellation) and the 25 Nov 2026 corrigendum (rule 21)</title>
+      <pubDate>Tue, 01 Dec 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-01.1</guid>
+      <description>2026-12-01 · package 2026-12-01.1</description>
+    </item>
     <item>
       <title>November 2026 GST revenue figures (GSTN advisory 692)</title>
       <pubDate>Tue, 01 Dec 2026 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Tue, 03 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-03.1</guid>
       <description>2026-11-03 · package 2026-11-03.1</description>
-    </item>
-    <item>
-      <title>Fix: 06/07-2026-CT sort order</title>
-      <pubDate>Mon, 02 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-02.4</guid>
-      <description>2026-11-02 · package 2026-11-02.4</description>
     </item>
 </channel></rss>
