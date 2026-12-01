@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-01",
   "datasets": {
     "meta": {
       "version": "2026-11-29.1",
@@ -51,10 +51,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/instrument-status.2026-11-23.1.json"
     },
     "gstn-advisories": {
-      "version": "2026-11-27.1",
-      "sha256": "0b05606965e25729ce42cf778a20f1a1d852fa2583c11091189fdff8651c72b6",
-      "bytes": 1233371,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gstn-advisories.2026-11-27.1.json"
+      "version": "2026-12-01.1",
+      "sha256": "ab07880bf46b11f27d366820f687843e08403302e9cbbe762a7e53e3b2ef38bf",
+      "bytes": 1234104,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gstn-advisories.2026-12-01.1.json"
     },
     "gst-faqs": {
       "version": "2026-09-03.1",
@@ -75,10 +75,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/press-releases.2026-10-11.1.json"
     },
     "gst-revenue": {
-      "version": "2026-11-02.1",
-      "sha256": "0f831890cab2e184ee6e0de5a3f4995e3c16110727498aa5304ac1d193af13e4",
-      "bytes": 261046,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-revenue.2026-11-02.1.json"
+      "version": "2026-12-01.1",
+      "sha256": "2ad8552b911361baab76bae3c5ace8a0230dd5d40f4150e007fee9a1301dfa9a",
+      "bytes": 261687,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-revenue.2026-12-01.1.json"
     },
     "gst-forms": {
       "version": "2026-11-21.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-01.1",
+      "date": "2026-12-01",
+      "note": "November 2026 GST revenue figures (GSTN advisory 692)"
+    },
     {
       "version": "2026-11-30.1",
       "date": "2026-11-30",
@@ -236,11 +241,6 @@
       "version": "2026-11-02.4",
       "date": "2026-11-02",
       "note": "Fix: 06/07-2026-CT sort order"
-    },
-    {
-      "version": "2026-11-02.3",
-      "date": "2026-11-02",
-      "note": "Notification 06/2026-Central Tax added; gists for 06/07-2026-CT"
     }
   ]
 }
