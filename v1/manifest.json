@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-02",
   "datasets": {
     "meta": {
-      "version": "2026-12-01.1",
-      "sha256": "9023e8bbb65f0074b0f8e67ea70e727c71f9b55d475fbc6977a0fab5723a4710",
+      "version": "2026-12-02.1",
+      "sha256": "78cf739ef0620de161503a9501d385ee9716bb79b715a0443c5433c4db574eed",
       "bytes": 1785,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-01.1.json"
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-02.1.json"
     },
     "enrichment": {
-      "version": "2026-12-01.1",
-      "sha256": "7d4756cd9ca5317a2fd4a477c2ff3ac367e385e281dc1a7aceb1da7169e6fe07",
-      "bytes": 1096018,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-01.1.json"
+      "version": "2026-12-02.1",
+      "sha256": "b02262613be51dfbacd30455282c43984de69bc436fa0c3750c4f69d3bcfca85",
+      "bytes": 1097564,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-02.1.json"
     },
     "caselaw": {
       "version": "2026-11-30.1",
@@ -105,10 +105,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-recode-2022.2026-10-21.1.json"
     },
     "search-index": {
-      "version": "2026-12-01.1",
-      "sha256": "96151fe7300dde2e6918d1d22e6f62df894fe875c50dd06aeaa72428abc1cd86",
-      "bytes": 980696,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-12-01.1.json"
+      "version": "2026-12-02.1",
+      "sha256": "2d584b12962636989752beb6ed9f2d574e589bb3993c31d1a38ae31cb294c678",
+      "bytes": 982451,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-12-02.1.json"
     },
     "semantic-index": {
       "version": "2026-11-29.2",
@@ -123,10 +123,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/dense-index.2026-09-03.1.json"
     },
     "instrument-index": {
-      "version": "2026-09-03.1",
-      "sha256": "820179124d692e05a192bcc2b81edca7b583dbaf7372bb0214e514ee7f7c65e1",
-      "bytes": 169150,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/instrument-index.2026-09-03.1.json"
+      "version": "2026-12-02.1",
+      "sha256": "3bd31e6f6490486734f87a9258daa25cba04d788ea9f5607e267b9507c17d7ed",
+      "bytes": 169907,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/instrument-index.2026-12-02.1.json"
     },
     "forms-index": {
       "version": "2026-12-01.1",
@@ -135,13 +135,18 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/forms-index.2026-12-01.1.json"
     },
     "quiz": {
-      "version": "2026-11-29.2",
-      "sha256": "af58b48349a040f631f78b5ff8b1539efbd7d75ec0af21e016ba159d9302b12a",
-      "bytes": 625745,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/quiz.2026-11-29.2.json"
+      "version": "2026-12-02.1",
+      "sha256": "118bf945b042829ca987186491c36b613b990c77cf037a1cdc52ad5aa9c79c6c",
+      "bytes": 626848,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/quiz.2026-12-02.1.json"
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-02.1",
+      "date": "2026-12-02",
+      "note": "Cancellation of registration content (rules 20, 21, 23) and notification matching brought up to date"
+    },
     {
       "version": "2026-12-01.1",
       "date": "2026-12-01",
@@ -236,11 +241,6 @@
       "version": "2026-11-03.2",
       "date": "2026-11-03",
       "note": "Fix: restore missing search-index tier stamps"
-    },
-    {
-      "version": "2026-11-03.1",
-      "date": "2026-11-03",
-      "note": "Fix: advisory 28 duplicate list sentence"
     }
   ]
 }
