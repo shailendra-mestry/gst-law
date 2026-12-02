@@ -51,10 +51,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/instrument-status.2026-11-23.1.json"
     },
     "gstn-advisories": {
-      "version": "2026-12-01.1",
-      "sha256": "ab07880bf46b11f27d366820f687843e08403302e9cbbe762a7e53e3b2ef38bf",
-      "bytes": 1234104,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gstn-advisories.2026-12-01.1.json"
+      "version": "2026-12-02.1",
+      "sha256": "959f8f6a504afb309c7f91ae8f45732925f8ba3331af1ef7f64d9bab2051f8dd",
+      "bytes": 1237892,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gstn-advisories.2026-12-02.1.json"
     },
     "gst-faqs": {
       "version": "2026-09-03.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-02.1",
+      "date": "2026-12-02",
+      "note": "GSTN advisories 693 (cancellation applications) and 694 (PPoB amendment, Rule 14A)"
+    },
     {
       "version": "2026-12-02.1",
       "date": "2026-12-02",
@@ -236,11 +241,6 @@
       "version": "2026-11-03.2",
       "date": "2026-11-03",
       "note": "Advisory 210: removed duplicated content block"
-    },
-    {
-      "version": "2026-11-03.2",
-      "date": "2026-11-03",
-      "note": "Fix: restore missing search-index tier stamps"
     }
   ]
 }

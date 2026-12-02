@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Tue, 01 Dec 2026 19:05:46 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 05:33:31 GMT</lastBuildDate>
+    <item>
+      <title>GSTN advisories 693 (cancellation applications) and 694 (PPoB amendment, Rule 14A)</title>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-02.1</guid>
+      <description>2026-12-02 · package 2026-12-02.1</description>
+    </item>
     <item>
       <title>Cancellation of registration content (rules 20, 21, 23) and notification matching brought up to date</title>
       <pubDate>Wed, 02 Dec 2026 06:30:00 GMT</pubDate>
@@ -114,12 +120,6 @@
     </item>
     <item>
       <title>Advisory 210: removed duplicated content block</title>
-      <pubDate>Tue, 03 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-03.2</guid>
-      <description>2026-11-03 · package 2026-11-03.2</description>
-    </item>
-    <item>
-      <title>Fix: restore missing search-index tier stamps</title>
       <pubDate>Tue, 03 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-03.2</guid>
       <description>2026-11-03 · package 2026-11-03.2</description>
