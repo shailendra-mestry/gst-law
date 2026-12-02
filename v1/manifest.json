@@ -81,10 +81,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-revenue.2026-12-01.1.json"
     },
     "gst-forms": {
-      "version": "2026-12-02.1",
-      "sha256": "0cac73f2a6727179d95125c5b67957e435f61982719fc3ca9ce30f60687d2a70",
-      "bytes": 867459,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-02.1.json"
+      "version": "2026-12-02.2",
+      "sha256": "0164e049826a7d8bfb6c9bf5caf34ca12f686b06058a62a97cde5bf2ad37a680",
+      "bytes": 867453,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-02.2.json"
     },
     "gst-rates": {
       "version": "2026-11-02.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-02.2",
+      "date": "2026-12-02",
+      "note": "FORM GST REG-38 brought in line with the corrigendum to Notification 05/2026-CT"
+    },
     {
       "version": "2026-12-02.1",
       "date": "2026-12-02",
@@ -236,11 +241,6 @@
       "version": "2026-11-05.1",
       "date": "2026-11-05",
       "note": "GSTN advisory 687: e-way bill numbering format revision"
-    },
-    {
-      "version": "2026-11-03.2",
-      "date": "2026-11-03",
-      "note": "Late-fee extension matching + 29 split section/rule references rejoined"
     }
   ]
 }
