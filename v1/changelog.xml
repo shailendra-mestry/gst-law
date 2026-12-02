@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Wed, 02 Dec 2026 05:33:31 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 13:38:12 GMT</lastBuildDate>
+    <item>
+      <title>FORM GST REG-17 and RFD-01 brought up to Notification 05/2026-CT and its corrigendum</title>
+      <pubDate>Wed, 02 Dec 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-02.1</guid>
+      <description>2026-12-02 · package 2026-12-02.1</description>
+    </item>
     <item>
       <title>GSTN advisories 693 (cancellation applications) and 694 (PPoB amendment, Rule 14A)</title>
       <pubDate>Wed, 02 Dec 2026 06:30:00 GMT</pubDate>
@@ -114,12 +120,6 @@
     </item>
     <item>
       <title>Late-fee extension matching + 29 split section/rule references rejoined</title>
-      <pubDate>Tue, 03 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-03.2</guid>
-      <description>2026-11-03 · package 2026-11-03.2</description>
-    </item>
-    <item>
-      <title>Advisory 210: removed duplicated content block</title>
       <pubDate>Tue, 03 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-03.2</guid>
       <description>2026-11-03 · package 2026-11-03.2</description>

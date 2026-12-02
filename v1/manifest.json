@@ -81,10 +81,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-revenue.2026-12-01.1.json"
     },
     "gst-forms": {
-      "version": "2026-11-21.1",
-      "sha256": "b4c487f2acab3933513d8f106f4b3b62511792c7f91e4a0bd2c848b8c8fc9796",
-      "bytes": 846853,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-11-21.1.json"
+      "version": "2026-12-02.1",
+      "sha256": "0cac73f2a6727179d95125c5b67957e435f61982719fc3ca9ce30f60687d2a70",
+      "bytes": 867459,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-02.1.json"
     },
     "gst-rates": {
       "version": "2026-11-02.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-02.1",
+      "date": "2026-12-02",
+      "note": "FORM GST REG-17 and RFD-01 brought up to Notification 05/2026-CT and its corrigendum"
+    },
     {
       "version": "2026-12-02.1",
       "date": "2026-12-02",
@@ -236,11 +241,6 @@
       "version": "2026-11-03.2",
       "date": "2026-11-03",
       "note": "Late-fee extension matching + 29 split section/rule references rejoined"
-    },
-    {
-      "version": "2026-11-03.2",
-      "date": "2026-11-03",
-      "note": "Advisory 210: removed duplicated content block"
     }
   ]
 }
