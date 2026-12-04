@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Wed, 02 Dec 2026 16:13:24 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:38:07 GMT</lastBuildDate>
+    <item>
+      <title>Engineering &amp; project consultancy hub (#152)</title>
+      <pubDate>Fri, 04 Dec 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-04.1</guid>
+      <description>2026-12-04 · package 2026-12-04.1</description>
+    </item>
     <item>
       <title>FORM GST REG-38 brought in line with the corrigendum to Notification 05/2026-CT</title>
       <pubDate>Wed, 02 Dec 2026 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Mon, 09 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-09.1</guid>
       <description>2026-11-09 · package 2026-11-09.1</description>
-    </item>
-    <item>
-      <title>GSTN advisory 687: e-way bill numbering format revision</title>
-      <pubDate>Thu, 05 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-05.1</guid>
-      <description>2026-11-05 · package 2026-11-05.1</description>
     </item>
 </channel></rss>
