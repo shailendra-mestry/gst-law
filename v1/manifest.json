@@ -3,10 +3,10 @@
   "generatedAt": "2026-12-14",
   "datasets": {
     "meta": {
-      "version": "2026-12-14.1",
-      "sha256": "cd6d3612a81f6c4c6b4c22a3baef80209f352b579cfc2eb786c78f090c500c6c",
+      "version": "2026-12-14.2",
+      "sha256": "409561c868bb82b8b8dc739f94b2ea70a7f4788c253dfcca1f979720c7ccb2e9",
       "bytes": 1785,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-14.1.json"
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-14.2.json"
     },
     "enrichment": {
       "version": "2026-12-14.1",
@@ -105,10 +105,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-recode-2022.2026-10-21.1.json"
     },
     "search-index": {
-      "version": "2026-12-14.1",
-      "sha256": "f178d1bfc616e5156493f39443478b4d81e2116247454181fb0639222124016f",
-      "bytes": 983358,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-12-14.1.json"
+      "version": "2026-12-14.2",
+      "sha256": "7eea53edfa88be0cd5822dc079eadf1cf17c294b7d9208fafaeb1f5aaeb5d22a",
+      "bytes": 983622,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-12-14.2.json"
     },
     "semantic-index": {
       "version": "2026-11-29.2",
@@ -123,10 +123,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/dense-index.2026-09-03.1.json"
     },
     "instrument-index": {
-      "version": "2026-12-02.1",
-      "sha256": "3bd31e6f6490486734f87a9258daa25cba04d788ea9f5607e267b9507c17d7ed",
-      "bytes": 169907,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/instrument-index.2026-12-02.1.json"
+      "version": "2026-12-14.1",
+      "sha256": "dd0291e2be1c89d2824c348e688684ecb642e793c0d256d590bff8421e0eb684",
+      "bytes": 170259,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/instrument-index.2026-12-14.1.json"
     },
     "forms-index": {
       "version": "2026-12-01.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-14.2",
+      "date": "2026-12-14",
+      "note": "Commencement dates and footnotes corrected (gst-reader #181)"
+    },
     {
       "version": "2026-12-14.1",
       "date": "2026-12-14",
@@ -236,11 +241,6 @@
       "version": "2026-11-22.1",
       "date": "2026-11-22",
       "note": "Updated: gstn-advisories"
-    },
-    {
-      "version": "2026-11-21.1",
-      "date": "2026-11-21",
-      "note": "Updated: meta, enrichment, gst-notifications, gst-circulars, gst-forms, search-index"
     }
   ]
 }
