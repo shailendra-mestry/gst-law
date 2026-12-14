@@ -3,22 +3,22 @@
   "generatedAt": "2026-12-14",
   "datasets": {
     "meta": {
-      "version": "2026-12-14.2",
-      "sha256": "409561c868bb82b8b8dc739f94b2ea70a7f4788c253dfcca1f979720c7ccb2e9",
+      "version": "2026-12-14.3",
+      "sha256": "b2a1776ca781a1516c722052bfda343a01c6adbd3932a5677025d775f3d8a177",
       "bytes": 1785,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-14.2.json"
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-14.3.json"
     },
     "enrichment": {
-      "version": "2026-12-14.1",
-      "sha256": "898963d44e18192eef7ad285ff8b29af3db4640eddb450d7cfa33d736adea0cd",
-      "bytes": 1109504,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-14.1.json"
+      "version": "2026-12-14.2",
+      "sha256": "d802a16b6963f123ceb52df04d4309880a3528d4bfa984f97b5207655143bf6d",
+      "bytes": 1111151,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-14.2.json"
     },
     "caselaw": {
-      "version": "2026-12-06.1",
-      "sha256": "44ac005a9692524115ffd29bea4aea32cb7a2d034e155129eaf09898ad606fcb",
-      "bytes": 724394,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-12-06.1.json"
+      "version": "2026-12-14.1",
+      "sha256": "f3d2ef559e0f5f5a91086f2e1ec357df63bb5885b28639640919d97b84e2eafc",
+      "bytes": 724395,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-12-14.1.json"
     },
     "gst-notifications": {
       "version": "2026-12-01.1",
@@ -27,10 +27,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-notifications.2026-12-01.1.json"
     },
     "gst-circulars": {
-      "version": "2026-11-23.1",
-      "sha256": "c0540f21a5428dec01e18f7f2a507dde863033b5cdccb69f1c48b513c45a0d92",
-      "bytes": 2795996,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-circulars.2026-11-23.1.json"
+      "version": "2026-12-14.1",
+      "sha256": "2526fd3a28c79382214b4a0cc7ab57e7976f194a7f591bcd0e9ae33ee63c9937",
+      "bytes": 2796223,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-circulars.2026-12-14.1.json"
     },
     "gst-instructions": {
       "version": "2026-11-03.1",
@@ -143,6 +143,11 @@
   },
   "changelog": [
     {
+      "version": "2026-12-14.3",
+      "date": "2026-12-14",
+      "note": "Updated: meta, enrichment, caselaw, gst-circulars"
+    },
+    {
       "version": "2026-12-14.2",
       "date": "2026-12-14",
       "note": "Commencement dates and footnotes corrected (gst-reader #181)"
@@ -234,11 +239,6 @@
     },
     {
       "version": "2026-11-22.2",
-      "date": "2026-11-22",
-      "note": "Updated: gstn-advisories"
-    },
-    {
-      "version": "2026-11-22.1",
       "date": "2026-11-22",
       "note": "Updated: gstn-advisories"
     }
