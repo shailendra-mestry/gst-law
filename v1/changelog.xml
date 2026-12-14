@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Sun, 06 Dec 2026 06:51:49 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 03:09:50 GMT</lastBuildDate>
+    <item>
+      <title>Updated: meta, enrichment, search-index</title>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-14.1</guid>
+      <description>2026-12-14 · package 2026-12-14.1</description>
+    </item>
     <item>
       <title>Rule 89(5) from 1 Nov 2026: refund notes, quiz, case law, REG-14</title>
       <pubDate>Sun, 06 Dec 2026 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Sat, 21 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-21.1</guid>
       <description>2026-11-21 · package 2026-11-21.1</description>
-    </item>
-    <item>
-      <title>Updated: gst-forms</title>
-      <pubDate>Tue, 10 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-10.1</guid>
-      <description>2026-11-10 · package 2026-11-10.1</description>
     </item>
 </channel></rss>
