@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "datasets": {
     "meta": {
-      "version": "2026-12-14.3",
-      "sha256": "b2a1776ca781a1516c722052bfda343a01c6adbd3932a5677025d775f3d8a177",
+      "version": "2026-12-15.1",
+      "sha256": "26e6c045e4ad490a2f5e36e2e1159c7d0662cd90d884187ae8b947ea27244b48",
       "bytes": 1785,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-14.3.json"
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-15.1.json"
     },
     "enrichment": {
       "version": "2026-12-14.2",
@@ -111,10 +111,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-12-14.2.json"
     },
     "semantic-index": {
-      "version": "2026-11-29.2",
-      "sha256": "15e9627b25ff7de441436df7c457c370fe08f338c9fb06eac3c320c4d544b7ad",
-      "bytes": 1307398,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/semantic-index.2026-11-29.2.json"
+      "version": "2026-12-15.1",
+      "sha256": "ed1e1e65d57a2f099bc8313ebc7cb57d240c6603281579cc2e29bbfa50b200bd",
+      "bytes": 1314711,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/semantic-index.2026-12-15.1.json"
     },
     "dense-index": {
       "version": "2026-09-03.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-15.1",
+      "date": "2026-12-15",
+      "note": "AI search index: re-vectored 69 stale rows"
+    },
     {
       "version": "2026-12-14.3",
       "date": "2026-12-14",
@@ -236,11 +241,6 @@
       "version": "2026-11-23.1",
       "date": "2026-11-23",
       "note": "Exports hub support: Goodluck India case, status fixes"
-    },
-    {
-      "version": "2026-11-22.2",
-      "date": "2026-11-22",
-      "note": "Updated: gstn-advisories"
     }
   ]
 }
