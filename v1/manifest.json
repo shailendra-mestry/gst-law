@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-18",
   "datasets": {
     "meta": {
-      "version": "2026-12-15.1",
-      "sha256": "26e6c045e4ad490a2f5e36e2e1159c7d0662cd90d884187ae8b947ea27244b48",
+      "version": "2026-12-18.1",
+      "sha256": "4ee9a96de8b6b57b50c34b5727c599c2b9802161528d55dcd0952d011a47e8a5",
       "bytes": 1785,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-15.1.json"
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-18.1.json"
     },
     "enrichment": {
       "version": "2026-12-14.2",
@@ -87,10 +87,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-06.1.json"
     },
     "gst-rates": {
-      "version": "2026-11-02.1",
-      "sha256": "4fd9e53602196803d50c58c28738eec7011916d0ba7766e05f5d3ce68da1d1fe",
-      "bytes": 910220,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2026-11-02.1.json"
+      "version": "2026-12-18.1",
+      "sha256": "2d9ee0fa8de4e7069952495cda143e2fd1c2a0da56bfa6ac28a668489345cfb0",
+      "bytes": 910427,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2026-12-18.1.json"
     },
     "hsn-master": {
       "version": "2026-09-26.1",
@@ -105,10 +105,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-recode-2022.2026-10-21.1.json"
     },
     "search-index": {
-      "version": "2026-12-14.2",
-      "sha256": "7eea53edfa88be0cd5822dc079eadf1cf17c294b7d9208fafaeb1f5aaeb5d22a",
-      "bytes": 983622,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-12-14.2.json"
+      "version": "2026-12-18.1",
+      "sha256": "15bea1f9501dd384b803e5a13c55de9f100cb2aacb275c6edfc54b6e28461451",
+      "bytes": 983562,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/search-index.2026-12-18.1.json"
     },
     "semantic-index": {
       "version": "2026-12-15.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-18.1",
+      "date": "2026-12-18",
+      "note": "EV transport/renting 5% rate fix, search index, meta (gst-reader #202, #205)"
+    },
     {
       "version": "2026-12-15.1",
       "date": "2026-12-15",
@@ -236,11 +241,6 @@
       "version": "2026-11-24.1",
       "date": "2026-11-24",
       "note": "Added CBIC corrigendum (18 Nov 2026) to Notification 05/2026-Central Tax to the notifications list"
-    },
-    {
-      "version": "2026-11-23.1",
-      "date": "2026-11-23",
-      "note": "Exports hub support: Goodluck India case, status fixes"
     }
   ]
 }
