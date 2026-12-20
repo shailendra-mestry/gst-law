@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-20",
   "datasets": {
     "meta": {
       "version": "2026-12-18.1",
@@ -9,10 +9,16 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-18.1.json"
     },
     "enrichment": {
-      "version": "2026-12-14.2",
-      "sha256": "d802a16b6963f123ceb52df04d4309880a3528d4bfa984f97b5207655143bf6d",
-      "bytes": 1111151,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-14.2.json"
+      "version": "2026-12-20.1",
+      "sha256": "5d4a2e56cc979374552c0e242a2c7c9cc78a125901482a0bc98df1781b5741fa",
+      "bytes": 1116798,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-20.1.json"
+    },
+    "students": {
+      "version": "2026-12-20.1",
+      "sha256": "84b79f2c9a28a85e3d1951b591c45bbec9cf059644adb158eb40a9195e1e6696",
+      "bytes": 34779,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/students.2026-12-20.1.json"
     },
     "caselaw": {
       "version": "2026-12-14.1",
@@ -143,6 +149,11 @@
   },
   "changelog": [
     {
+      "version": "2026-12-20.1",
+      "date": "2026-12-20",
+      "note": "Updated: enrichment, students"
+    },
+    {
       "version": "2026-12-18.1",
       "date": "2026-12-18",
       "note": "EV transport/renting 5% rate fix, search index, meta (gst-reader #202, #205)"
@@ -236,11 +247,6 @@
       "version": "2026-11-27.1",
       "date": "2026-11-27",
       "note": "GSTN advisories 690 (e-Invoice maintenance 28-29 Nov) and 691 (RFD-01 refund enhancements from 1 Dec 2026)"
-    },
-    {
-      "version": "2026-11-24.1",
-      "date": "2026-11-24",
-      "note": "Added CBIC corrigendum (18 Nov 2026) to Notification 05/2026-Central Tax to the notifications list"
     }
   ]
 }
