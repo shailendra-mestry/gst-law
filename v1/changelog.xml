@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Sun, 20 Dec 2026 09:28:22 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 16:29:36 GMT</lastBuildDate>
+    <item>
+      <title>Section 115 pre-deposit interest note: rate unsettled</title>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-22.1</guid>
+      <description>2026-12-22 · package 2026-12-22.1</description>
+    </item>
     <item>
       <title>Updated: enrichment, students</title>
       <pubDate>Sun, 20 Dec 2026 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Sun, 29 Nov 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-11-29.1</guid>
       <description>2026-11-29 · package 2026-11-29.1</description>
-    </item>
-    <item>
-      <title>GSTN advisories 690 (e-Invoice maintenance 28-29 Nov) and 691 (RFD-01 refund enhancements from 1 Dec 2026)</title>
-      <pubDate>Fri, 27 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-27.1</guid>
-      <description>2026-11-27 · package 2026-11-27.1</description>
     </item>
 </channel></rss>
