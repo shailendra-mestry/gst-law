@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-24",
   "datasets": {
     "meta": {
       "version": "2026-12-18.1",
@@ -9,10 +9,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-18.1.json"
     },
     "enrichment": {
-      "version": "2026-12-22.1",
-      "sha256": "e2e89d5088ff0db569d1189581ef1b752e1bd1edf08dfc1f90c79169a525a80a",
-      "bytes": 1117053,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-22.1.json"
+      "version": "2026-12-24.1",
+      "sha256": "978905e70c3a5c02cef90e7d663b6b1f853f4e85fa0dbe1a8b899f4e974cd547",
+      "bytes": 1121035,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-24.1.json"
     },
     "students": {
       "version": "2026-12-20.1",
@@ -21,10 +21,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/students.2026-12-20.1.json"
     },
     "caselaw": {
-      "version": "2026-12-14.1",
-      "sha256": "f3d2ef559e0f5f5a91086f2e1ec357df63bb5885b28639640919d97b84e2eafc",
-      "bytes": 724395,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-12-14.1.json"
+      "version": "2026-12-24.1",
+      "sha256": "586dab6c6eb92dc62b885fabf1660e422305eb609fbed1c76ee8f1d6dda02b0c",
+      "bytes": 738869,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-12-24.1.json"
     },
     "gst-notifications": {
       "version": "2026-12-01.1",
@@ -87,10 +87,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-revenue.2026-12-01.1.json"
     },
     "gst-forms": {
-      "version": "2026-12-06.1",
-      "sha256": "b4a9194a39bfc983e70e5a6203a241da5d55e7975aaf8c6b86baafe6722513d8",
-      "bytes": 867600,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-06.1.json"
+      "version": "2026-12-24.1",
+      "sha256": "a691fe93d695ab07e7e5ad4e43468d32f7cd4a606bebf2864eb5d8ff312114c8",
+      "bytes": 871917,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-24.1.json"
     },
     "gst-rates": {
       "version": "2026-12-18.1",
@@ -99,10 +99,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2026-12-18.1.json"
     },
     "hsn-master": {
-      "version": "2026-09-26.1",
-      "sha256": "5dfae5255f18683bb29162d06d41088af141c80dda70aca4555ca7adefb9d264",
-      "bytes": 3329768,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-master.2026-09-26.1.json"
+      "version": "2026-12-24.1",
+      "sha256": "51bfd01c56a192fadbf5e830cfd7e214f1439a53819a6e88c2dc321ff5d78b70",
+      "bytes": 3512286,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-master.2026-12-24.1.json"
     },
     "hsn-recode-2022": {
       "version": "2026-10-21.1",
@@ -148,6 +148,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-24.1",
+      "date": "2026-12-24",
+      "note": "HSN customs duty rates, refund and annual-return fixes, Finance Act tracker, Tata Steel case"
+    },
     {
       "version": "2026-12-22.1",
       "date": "2026-12-22",
@@ -242,11 +247,6 @@
       "version": "2026-11-29.2",
       "date": "2026-11-29",
       "note": "Case law: D.P. Jain (corporate guarantees), Metal One, Alstom and JFE Steel (secondment)"
-    },
-    {
-      "version": "2026-11-29.1",
-      "date": "2026-11-29",
-      "note": "Case law: Bhandari Scrap Traders, K.K. Alloys, Rainbow Papers"
     }
   ]
 }
