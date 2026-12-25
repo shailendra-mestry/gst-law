@@ -99,10 +99,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2026-12-18.1.json"
     },
     "hsn-master": {
-      "version": "2026-12-24.1",
-      "sha256": "51bfd01c56a192fadbf5e830cfd7e214f1439a53819a6e88c2dc321ff5d78b70",
-      "bytes": 3512286,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-master.2026-12-24.1.json"
+      "version": "2026-12-25.1",
+      "sha256": "700f6ab6ca51628fc8cf2f7a1ae3502c924b1018d0a6acd2c9c2f68c0ff33875",
+      "bytes": 3510575,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-master.2026-12-25.1.json"
     },
     "hsn-recode-2022": {
       "version": "2026-10-21.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-25.1",
+      "date": "2026-12-25",
+      "note": "HSN customs duty audit corrections"
+    },
     {
       "version": "2026-12-24.1",
       "date": "2026-12-24",
@@ -236,11 +241,6 @@
       "version": "2026-11-29.2",
       "date": "2026-11-29",
       "note": "Updated: quiz"
-    },
-    {
-      "version": "2026-11-29.2",
-      "date": "2026-11-29",
-      "note": "Case law: D.P. Jain (corporate guarantees), Metal One, Alstom and JFE Steel (secondment)"
     }
   ]
 }
