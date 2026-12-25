@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "datasets": {
     "meta": {
       "version": "2026-12-18.1",
@@ -121,12 +121,6 @@
       "sha256": "ed1e1e65d57a2f099bc8313ebc7cb57d240c6603281579cc2e29bbfa50b200bd",
       "bytes": 1314711,
       "url": "https://shailendra-mestry.github.io/gst-law/v1/semantic-index.2026-12-15.1.json"
-    },
-    "dense-index": {
-      "version": "2026-09-03.1",
-      "sha256": "e0009055104643734d50f834dcaf411703791033ac9727c805ba730e1d8ec4ea",
-      "bytes": 424427,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/dense-index.2026-09-03.1.json"
     },
     "instrument-index": {
       "version": "2026-12-14.1",
