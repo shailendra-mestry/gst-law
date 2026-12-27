@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-27",
   "datasets": {
     "meta": {
       "version": "2026-12-18.1",
@@ -9,10 +9,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/meta.2026-12-18.1.json"
     },
     "enrichment": {
-      "version": "2026-12-24.1",
-      "sha256": "978905e70c3a5c02cef90e7d663b6b1f853f4e85fa0dbe1a8b899f4e974cd547",
-      "bytes": 1121035,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-24.1.json"
+      "version": "2026-12-27.1",
+      "sha256": "e80032dcbb52f642b17679e5a2e1e3e580d856302f058d6119159758a1c5956a",
+      "bytes": 1223044,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/enrichment.2026-12-27.1.json"
     },
     "students": {
       "version": "2026-12-20.1",
@@ -21,10 +21,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/students.2026-12-20.1.json"
     },
     "caselaw": {
-      "version": "2026-12-24.1",
-      "sha256": "586dab6c6eb92dc62b885fabf1660e422305eb609fbed1c76ee8f1d6dda02b0c",
-      "bytes": 738869,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-12-24.1.json"
+      "version": "2026-12-27.1",
+      "sha256": "a4d4eee11b99374e60043a6eaa8e70517705ba058cb3410537c3b07e6d2b9b84",
+      "bytes": 798703,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/caselaw.2026-12-27.1.json"
     },
     "gst-notifications": {
       "version": "2026-12-01.1",
@@ -87,22 +87,22 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-revenue.2026-12-01.1.json"
     },
     "gst-forms": {
-      "version": "2026-12-24.1",
-      "sha256": "a691fe93d695ab07e7e5ad4e43468d32f7cd4a606bebf2864eb5d8ff312114c8",
-      "bytes": 871917,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-24.1.json"
+      "version": "2026-12-27.1",
+      "sha256": "f66b1db432401640656d529dda0d676515bea7ec032bd3ce3b2dbbd39901e139",
+      "bytes": 872037,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-27.1.json"
     },
     "gst-rates": {
-      "version": "2026-12-18.1",
-      "sha256": "2d9ee0fa8de4e7069952495cda143e2fd1c2a0da56bfa6ac28a668489345cfb0",
-      "bytes": 910427,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2026-12-18.1.json"
+      "version": "2026-12-27.1",
+      "sha256": "8bc0364134d8ea83b05400a5b5b0b476830df95d322c39e8911ce60998d09df1",
+      "bytes": 913416,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2026-12-27.1.json"
     },
     "hsn-master": {
-      "version": "2026-12-25.1",
-      "sha256": "700f6ab6ca51628fc8cf2f7a1ae3502c924b1018d0a6acd2c9c2f68c0ff33875",
-      "bytes": 3510575,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-master.2026-12-25.1.json"
+      "version": "2026-12-27.1",
+      "sha256": "5264d0b463f61532d5b0766655e3908840682cb1e439135115536dfab581209d",
+      "bytes": 3510847,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/hsn-master.2026-12-27.1.json"
     },
     "hsn-recode-2022": {
       "version": "2026-10-21.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2026-12-27.1",
+      "date": "2026-12-27",
+      "note": "Tool accuracy audit: rates, forms, HSN, enrichment, 24 landmark case judgments"
+    },
     {
       "version": "2026-12-25.1",
       "date": "2026-12-25",
@@ -236,11 +241,6 @@
       "version": "2026-11-29.3",
       "date": "2026-11-29",
       "note": "Statutory text: OCR and parse fixes (search, quiz quotes, checklists)"
-    },
-    {
-      "version": "2026-11-29.2",
-      "date": "2026-11-29",
-      "note": "Updated: quiz"
     }
   ]
 }
