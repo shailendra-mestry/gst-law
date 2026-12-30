@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Wed, 30 Dec 2026 08:44:40 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 14:18:21 GMT</lastBuildDate>
+    <item>
+      <title>Garment price-threshold rows: correct earlier rate (12%)</title>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-30.2</guid>
+      <description>2026-12-30 · package 2026-12-30.2</description>
+    </item>
     <item>
       <title>Updated: instrument-status, gst-rates</title>
       <pubDate>Wed, 30 Dec 2026 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Tue, 01 Dec 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-12-01.1</guid>
       <description>2026-12-01 · package 2026-12-01.1</description>
-    </item>
-    <item>
-      <title>Education &amp; training sector hub: 8 new case notes</title>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-11-30.1</guid>
-      <description>2026-11-30 · package 2026-11-30.1</description>
     </item>
 </channel></rss>
