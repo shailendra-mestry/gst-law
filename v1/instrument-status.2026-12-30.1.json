@@ -224,6 +224,19 @@
     }
    ]
   },
+  "1003038": {
+   "no": "28/02/2018-GST",
+   "status": "withdrawn",
+   "events": [
+    {
+     "action": "withdrawn",
+     "byNo": "50/24/2018-GST",
+     "byId": 1003016,
+     "byDate": "2018-07-31",
+     "gist": "1/2017-Central Tax (Rate) dated 28th June 2017. 4. Hence, Circular No. 28/02/2018-GST , dated 08.01.2018 as amended vide Corrigendum dated 18.01.2018 and Order No 02/2018-Central Tax dated 31.03.2018 is withdrawn w.e.f 27.07.2018. Difficulty if any, in the imp"
+    }
+   ]
+  },
   "1003064": {
    "no": "2/2/2017-GST",
    "status": "rescinded",
