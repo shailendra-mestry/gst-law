@@ -93,10 +93,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-27.1.json"
     },
     "gst-rates": {
-      "version": "2027-01-01.1",
-      "sha256": "88539ceb45e0f16e2b647a10c53b0ccb700bac80b5e40b84189c534f8c2955ae",
-      "bytes": 918429,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2027-01-01.1.json"
+      "version": "2027-01-01.2",
+      "sha256": "6bb3f95b91768ad445366cf4bf72c6513bbbb7a58d35311bfe498589c5071da2",
+      "bytes": 918443,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2027-01-01.2.json"
     },
     "hsn-master": {
       "version": "2026-12-27.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2027-01-01.2",
+      "date": "2027-01-01",
+      "note": "GST rates: correct the Schedule III / II serial numbers of tobacco, pan masala and biris (19/2025-CTR)"
+    },
     {
       "version": "2027-01-01.1",
       "date": "2027-01-01",
@@ -236,11 +241,6 @@
       "version": "2026-12-02.1",
       "date": "2026-12-02",
       "note": "Cancellation of registration content (rules 20, 21, 23) and notification matching brought up to date"
-    },
-    {
-      "version": "2026-12-01.1",
-      "date": "2026-12-01",
-      "note": "Notification 08/2026-Central Tax (rule 20 auto-cancellation) and the 25 Nov 2026 corrigendum (rule 21)"
     }
   ]
 }

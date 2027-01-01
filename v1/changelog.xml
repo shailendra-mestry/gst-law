@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Fri, 01 Jan 2027 06:08:25 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 07:19:38 GMT</lastBuildDate>
+    <item>
+      <title>GST rates: correct the Schedule III / II serial numbers of tobacco, pan masala and biris (19/2025-CTR)</title>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2027-01-01.2</guid>
+      <description>2027-01-01 · package 2027-01-01.2</description>
+    </item>
     <item>
       <title>Coal, lignite and peat carry no compensation cess from 22 Sep 2025</title>
       <pubDate>Fri, 01 Jan 2027 06:30:00 GMT</pubDate>
@@ -117,11 +123,5 @@
       <pubDate>Wed, 02 Dec 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-12-02.1</guid>
       <description>2026-12-02 · package 2026-12-02.1</description>
-    </item>
-    <item>
-      <title>Notification 08/2026-Central Tax (rule 20 auto-cancellation) and the 25 Nov 2026 corrigendum (rule 21)</title>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-12-01.1</guid>
-      <description>2026-12-01 · package 2026-12-01.1</description>
     </item>
 </channel></rss>
