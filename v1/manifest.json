@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2027-01-01",
   "datasets": {
     "meta": {
       "version": "2026-12-18.1",
@@ -93,10 +93,10 @@
       "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-forms.2026-12-27.1.json"
     },
     "gst-rates": {
-      "version": "2026-12-30.2",
-      "sha256": "08f09e4dad085706d0810787314cd38437f93a1bc481e3d6721d189884304980",
-      "bytes": 918471,
-      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2026-12-30.2.json"
+      "version": "2027-01-01.1",
+      "sha256": "88539ceb45e0f16e2b647a10c53b0ccb700bac80b5e40b84189c534f8c2955ae",
+      "bytes": 918429,
+      "url": "https://shailendra-mestry.github.io/gst-law/v1/gst-rates.2027-01-01.1.json"
     },
     "hsn-master": {
       "version": "2026-12-27.1",
@@ -142,6 +142,11 @@
     }
   },
   "changelog": [
+    {
+      "version": "2027-01-01.1",
+      "date": "2027-01-01",
+      "note": "Coal, lignite and peat carry no compensation cess from 22 Sep 2025"
+    },
     {
       "version": "2026-12-30.2",
       "date": "2026-12-30",
@@ -236,11 +241,6 @@
       "version": "2026-12-01.1",
       "date": "2026-12-01",
       "note": "Notification 08/2026-Central Tax (rule 20 auto-cancellation) and the 25 Nov 2026 corrigendum (rule 21)"
-    },
-    {
-      "version": "2026-12-01.1",
-      "date": "2026-12-01",
-      "note": "November 2026 GST revenue figures (GSTN advisory 692)"
     }
   ]
 }

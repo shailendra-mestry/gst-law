@@ -3,7 +3,13 @@
   <title>GST law — data updates</title>
   <link>https://shailendra-mestry.github.io/gst-law/v1/changelog.html</link>
   <description>Every data refresh shipped to the GST law app.</description>
-  <lastBuildDate>Wed, 30 Dec 2026 14:18:21 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:08:25 GMT</lastBuildDate>
+    <item>
+      <title>Coal, lignite and peat carry no compensation cess from 22 Sep 2025</title>
+      <pubDate>Fri, 01 Jan 2027 06:30:00 GMT</pubDate>
+      <guid isPermaLink="false">2027-01-01.1</guid>
+      <description>2027-01-01 · package 2027-01-01.1</description>
+    </item>
     <item>
       <title>Garment price-threshold rows: correct earlier rate (12%)</title>
       <pubDate>Wed, 30 Dec 2026 06:30:00 GMT</pubDate>
@@ -114,12 +120,6 @@
     </item>
     <item>
       <title>Notification 08/2026-Central Tax (rule 20 auto-cancellation) and the 25 Nov 2026 corrigendum (rule 21)</title>
-      <pubDate>Tue, 01 Dec 2026 06:30:00 GMT</pubDate>
-      <guid isPermaLink="false">2026-12-01.1</guid>
-      <description>2026-12-01 · package 2026-12-01.1</description>
-    </item>
-    <item>
-      <title>November 2026 GST revenue figures (GSTN advisory 692)</title>
       <pubDate>Tue, 01 Dec 2026 06:30:00 GMT</pubDate>
       <guid isPermaLink="false">2026-12-01.1</guid>
       <description>2026-12-01 · package 2026-12-01.1</description>
